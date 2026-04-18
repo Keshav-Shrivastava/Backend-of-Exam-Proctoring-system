@@ -33,4 +33,4 @@ public class AuthController {
     public User register(@RequestBody User user) {
         return service.register(user);
     }
-}
+ }
